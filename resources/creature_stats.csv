@@ -1,0 +1,4 @@
+name,health_low,health_high,attack_low,attack_high,defense_low,defense_high,drop_low,drop_high,location
+Fish,5,8,1,2,0,1,1,3,near
+Eel,6,10,2,3,1,2,3,5,near
+Crustacean,9,15,1,3,1,2,2,7,near

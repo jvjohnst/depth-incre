@@ -1,0 +1,131 @@
+Overview:
+- Deep in the ocean is a massive machine with self-preservation mechanisms.
+- When the machine is having issues, it wakes up humans/beings out of stasis to repair it.
+- A side effect/intended part of the stasis is that the subjects have amnesia.
+- You play as a character who coordinates all the other beings and gets the machine back to harmony.
+- Only your character is free to roam.
+- Other characters can offer useful services but are limited to their own chamber.
+- Each character has instinctual knowledge of their jobs, but no memories.
+
+Plot:
+- You wake up in a chamber that is filling with water.
+- Once you drain the water, you can activate the controls and bring your chamber 
+
+Items:
+- Bilge Tool - 
+- Backpack - 
+- Autowelder - 
+- Flashlight - needs battery packs to run
+- Battery packs - Can be charged in Main Capsule
+
+Resources:
+- Metal
+- Circuitry
+- Plastics 
+- Organics
+
+Systems:
+- Water Leaks - Parts of the complex are constantly flooding with water.
+-- If there's too much water, the chamber won't work
+-- Action - Bilge Water - Dump water out into drain on wall
+-- Upgrade your tool for dumping water out - Hands, spoon, cup, bucket, pump,
+
+- Debris - parts of the complex have collapsed and need to be manually cleared
+    - Action - Clear Debris collects metal/components
+
+Make Repairs - Different parts of the complex need to be repaired
+    - Action - Make Repairs - Patch holes, fix panels, restore functionality
+
+Areas:
+- Main Capsule - starting area, your stasis chamber, main drain, etc.
+    -   Hexagonal
+        - Stasis chamber
+        - Fabricator
+        - Control Panel
+        - Drain
+        - Bulkhead
+        - Airlock
+
+- Network - Endless system of hallways, chambers, and bulkheads leading throughout the compound
+    - Rundown and covered in debris
+    - Exploring the network is slow and deliberate. You clear debris, salvage components, and make repairs as you go.
+    - After completing certain amounts of the network, you will unlock new things
+
+- Observation Deck
+    - Climb up a ladder to get a 360 view
+    - Can't see much but confirms you're underwater and you spot creatures swimming around
+    - When the lights are on later, you can see most of the complex
+    - Central Tower
+
+- Storerooms
+    - When you activate, you awake another being. They can fetch items for you but it takes time
+
+- Drone deck
+    - When you activate, you awake another being. They can create, repair, and upgrade various drones
+
+- Survey Deck
+    - Once activated, the Salvager's range increases dramatically
+
+- Laboratory
+    - Once activated, you awake a team of beings. They can upgrade your items and eventually fabricate the final objective
+
+- Main Generator
+    - Needs to be repaired
+    - Activates lights + all systems
+    - Autobilge system
+
+- Random Events:
+    - Lockers - Find some supplies
+    - Weapons Storage - Attack upgrades for the Salvager
+    - Robotics Lab - Battery upgrade?
+    - Stasis Chambers
+
+- Main Tower
+    - Activate Main Generator
+    - Activate Survey Deck + use Salvager to open hatch
+
+
+
+---------
+Drones:
+
+Salvager:
+- Remotely operate a drone to explore the area for debris
+- Will have to fight various sea creatures
+- If disabled, will return to base and need to be repaired
+- Stats: Battery, Health, Defense, Attack, Capacity
+
+Finder:
+- Works in the Storerooms, fetching items for you alongside the worker
+- Stats: Speed, Capacity, Autofetch
+
+Fixer:
+- Automatically repairs the Network
+- Will remain dormant until there's enough cleared to make a trip worth it
+- Stats: Battery, Speed, Efficiency
+
+Explorer:
+- Automatically clears and maps the Network
+- Finds and brings materials back to Drone Deck for you to collect
+- Stats: Battery, Speed, Efficiency, Capacity
+
+
+----------
+Salvaging
+- Send the Salvager out 
+- Randomly encounter creatures, find debris, and other events
+- Killing creatures provides Organics
+- Starts at short range with easy to kill creatures, minimal salvage
+- After activating the Survey Deck, can go further out - harder creatures, more salvage
+
+Sea Creatures:
+- Varying threat levels of beasts
+- Drops different amounts of Organics
+- Stats: Health, Attack, Defense, Drops, Rarity
+
+Open Hatch:
+- When you discover the Main Tower and repair the Main Generator, you notice locks on the outside of the door
+- Notes that you'll need to activate it from the outside and that you're further out than before
+- Once Survey Deck is activated and above is noted: 
+    - You must kill X number of Sea Creatures (last one is boss)
+    - Salvager then unlocks the door
