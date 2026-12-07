@@ -15,8 +15,11 @@ class Character():
         self._bilge_upgrade_level = 0
 
         # Resource amounts
-        self.metals = 0
-        self.circuitry = 0
-        self.plastics = 0
-        self.organics = 0
-        self.minerals = 0
+        self.resources = {
+                    'Metals': 0,
+                    'Minerals': 0,
+                    'Circuitry': 0,
+                    'Plastics': 0,
+                    'Organics': 0
+                          }
+
